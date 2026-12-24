@@ -14,7 +14,7 @@ interface Arrayable
     /**
      * Converts the object to an array.
      *
-     * @return array The array representation.
+     * @return array<array-key, mixed> The array representation.
      */
     public function toArray(): array;
 }
