@@ -56,3 +56,7 @@ Those decisions belong to the implementing object or to a serializer package.
 ## Typical Consumers
 
 Packages such as paginator, iterator helpers, HTTP responders, and config exporters can depend on this contract when they only need an array shape and do not need object-specific behavior.
+
+## Development
+
+Run `composer install` and `composer test` to verify the interface and an independent implementation. The test workflow runs on PHP 8.4 and 8.5.
